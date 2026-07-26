@@ -1,0 +1,11 @@
+item_name,current_quantity,reorder_threshold
+Widget A,150,100
+Widget B,8,50
+Gadget X,0,30
+Connector Y,45,40
+Bolt Pack,12,60
+Cable Spool,5,20
+Mounting Bracket,25,100
+Power Supply,18,15
+Fastener Kit,3,25
+Enclosure Box,50,50

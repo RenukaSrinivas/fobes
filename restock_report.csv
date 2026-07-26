@@ -1,0 +1,7 @@
+item_name,current_quantity,reorder_threshold,priority,suggested_reorder_quantity
+Gadget X,0,30,CRITICAL,45
+Fastener Kit,3,25,CRITICAL,34
+Cable Spool,5,20,CRITICAL,25
+Widget B,8,50,CRITICAL,67
+Bolt Pack,12,60,CRITICAL,78
+Mounting Bracket,25,100,CRITICAL,125
